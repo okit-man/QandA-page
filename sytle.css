@@ -6,7 +6,7 @@
 body {
     background-color: aliceblue;
     font-family: 'Times New Roman', Times, serif;
-    min-height: 100vh;
+    /* min-height: 100vh; */
     
 }
 .animated-text {
@@ -153,9 +153,9 @@ p {
         text-align: center;
     }
     .question {
-        background-color: red;
-        width: 75%;
+        /* background-color: red; */
         /* width: auto; */
+        width: 75%;
         margin: 1rem 5rem 0 5rem;
     }
     .question-button {
@@ -181,11 +181,11 @@ p {
     }
     .question {
         /* width: 60%; */
+        /* background-color: blue; */
+        /* margin-left: 7rem; */
         width: 100%;
-        background-color: blue;
         padding: 0.8rem;
         margin: 1rem 0 0 0;
-        /* margin-left: 7rem; */
     }
       
      .question-button {
